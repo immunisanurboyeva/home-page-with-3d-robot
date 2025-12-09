@@ -1,0 +1,7 @@
+echo "# home-page-with-3d-robot" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/immunisanurboyeva/home-page-with-3d-robot.git
+git push -u origin main
